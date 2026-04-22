@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rifas Premium</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar container">
+      <div class="logo">Rifas<span>Premium</span></div>
+      <ul class="nav-links">
+        <li><a href="#premios">Premios</a></li>
+        <li><a href="#boletos">Boletos</a></li>
+        <li><a href="#comprar">Comprar</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content container">
+      <div class="hero-text">
+        <p class="badge">Rifa activa</p>
+        <h1>Participa y gana un premio increíble</h1>
+        <p>
+          Compra tus boletos de forma rápida y segura. 
+          Mientras más boletos compres, más oportunidades tienes de ganar.
+        </p>
+
+        <div class="countdown-box">
+          <h3>La rifa termina en:</h3>
+          <div class="countdown" id="countdown">
+            <div><span id="days">00</span><small>Días</small></div>
+            <div><span id="hours">00</span><small>Horas</small></div>
+            <div><span id="minutes">00</span><small>Min</small></div>
+            <div><span id="seconds">00</span><small>Seg</small></div>
+          </div>
+        </div>
+
+        <a href="#comprar" class="btn btn-primary">Comprar boletos</a>
+      </div>
+
+      <div class="hero-card">
+        <img
+          src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+          alt="Premio principal"
+        />
+        <div class="hero-card-info">
+          <h3>Premio Principal</h3>
+          <p>Vehículo + bono en efectivo</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="stats container">
+    <div class="stat-card">
+      <h3>5,000+</h3>
+      <p>Boletos vendidos</p>
+    </div>
+    <div class="stat-card">
+      <h3>3</h3>
+      <p>Premios disponibles</p>
+    </div>
+    <div class="stat-card">
+      <h3>RD$200</h3>
+      <p>Precio por boleto</p>
+    </div>
+    <div class="stat-card">
+      <h3>100%</h3>
+      <p>Transparencia</p>
+    </div>
+  </section>
+
+  <section id="premios" class="section container">
+    <div class="section-header">
+      <p class="section-tag">Premios</p>
+      <h2>Lo que puedes ganar</h2>
+    </div>
+
+    <div class="prizes-grid">
+      <article class="prize-card">
+        <img
+          src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1000&q=80"
+          alt="Carro"
+        />
+        <div class="prize-content">
+          <h3>1er Premio</h3>
+          <p>Vehículo en excelentes condiciones listo para entregar.</p>
+        </div>
+      </article>
+
+      <article class="prize-card">
+        <img
+          src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1000&q=80"
+          alt="Dinero"
+        />
+        <div class="prize-content">
+          <h3>2do Premio</h3>
+          <p>RD$50,000 en efectivo para el ganador.</p>
+        </div>
+      </article>
+
+      <article class="prize-card">
+        <img
+          src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=1000&q=80"
+          alt="Tecnología"
+        />
+        <div class="prize-content">
+          <h3>3er Premio</h3>
+          <p>Smartphone de última generación.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="boletos" class="section dark-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Boletos</p>
+        <h2>Elige tu paquete</h2>
+      </div>
+
+      <div class="ticket-grid">
+        <div class="ticket-card">
+          <h3>1 boleto</h3>
+          <p class="price">RD$200</p>
+          <ul>
+            <li>1 oportunidad de ganar</li>
+            <li>Pago rápido</li>
+            <li>Confirmación inmediata</li>
+          </ul>
+          <button class="btn btn-outline select-package" data-qty="1" data-price="200">
+            Seleccionar
+          </button>
+        </div>
+
+        <div class="ticket-card featured">
+          <span class="popular">Más popular</span>
+          <h3>5 boletos</h3>
+          <p class="price">RD$1,000</p>
+          <ul>
+            <li>5 oportunidades de ganar</li>
+            <li>Ideal para aumentar chances</li>
+            <li>Confirmación inmediata</li>
+          </ul>
+          <button class="btn btn-primary select-package" data-qty="5" data-price="1000">
+            Seleccionar
+          </button>
+        </div>
+
+        <div class="ticket-card">
+          <h3>10 boletos</h3>
+          <p class="price">RD$2,000</p>
+          <ul>
+            <li>10 oportunidades de ganar</li>
+            <li>Mayor probabilidad</li>
+            <li>Pago rápido y seguro</li>
+          </ul>
+          <button class="btn btn-outline select-package" data-qty="10" data-price="2000">
+            Seleccionar
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comprar" class="section container">
+    <div class="section-header">
+      <p class="section-tag">Compra</p>
+      <h2>Completa tu participación</h2>
+    </div>
+
+    <div class="purchase-wrapper">
+      <form class="purchase-form" id="raffleForm">
+        <div class="form-group">
+          <label for="name">Nombre completo</label>
+          <input type="text" id="name" placeholder="Tu nombre" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Teléfono</label>
+          <input type="tel" id="phone" placeholder="809-000-0000" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" placeholder="correo@email.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="qty">Cantidad de boletos</label>
+          <input type="number" id="qty" min="1" value="1" required />
+        </div>
+
+        <div class="form-group">
+          <label for="payment">Método de pago</label>
+          <select id="payment" required>
+            <option value="">Selecciona una opción</option>
+            <option value="transferencia">Transferencia bancaria</option>
+            <option value="tarjeta">Tarjeta</option>
+            <option value="paypal">PayPal</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary full-width">
+          Participar ahora
+        </button>
+      </form>
+
+      <div class="summary-card">
+        <h3>Resumen de compra</h3>
+        <div class="summary-row">
+          <span>Precio por boleto:</span>
+          <strong>RD$<span id="ticketPrice">200</span></strong>
+        </div>
+        <div class="summary-row">
+          <span>Cantidad:</span>
+          <strong><span id="ticketQty">1</span></strong>
+        </div>
+        <div class="summary-row total">
+          <span>Total:</span>
+          <strong>RD$<span id="totalPrice">200</span></strong>
+        </div>
+
+        <div class="payment-note">
+          <p>
+            Luego de completar el pago, recibirás la confirmación de tus boletos.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Confianza</p>
+        <h2>Lo que dicen nuestros participantes</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <p>"El proceso fue rápido y muy claro. Recomendada."</p>
+          <h4>- Carlos M.</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"Compré mis boletos en minutos y recibí confirmación al instante."</p>
+          <h4>- Andrea R.</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"La página se ve profesional y transmite confianza."</p>
+          <h4>- José P.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section container">
+    <div class="section-header">
+      <p class="section-tag">FAQ</p>
+      <h2>Preguntas frecuentes</h2>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question">¿Cómo sé que mi boleto fue registrado?</button>
+        <div class="faq-answer">
+          <p>Recibirás una confirmación por correo o WhatsApp con los detalles de tu participación.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">¿Cuándo se anuncia el ganador?</button>
+        <div class="faq-answer">
+          <p>La fecha del sorteo se anuncia previamente en la página y en nuestras redes sociales.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">¿Puedo comprar varios boletos?</button>
+        <div class="faq-answer">
+          <p>Sí. Puedes comprar la cantidad de boletos que desees para aumentar tus posibilidades.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Rifas Premium. Todos los derechos reservados.</p>
+      <p>Instagram | WhatsApp | Facebook</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="successModal">
+    <div class="modal-content">
+      <h3>¡Participación registrada!</h3>
+      <p>Tu formulario fue enviado correctamente.</p>
+      <button class="btn btn-primary" id="closeModal">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
